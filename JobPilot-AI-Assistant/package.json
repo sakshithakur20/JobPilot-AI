@@ -1,0 +1,18 @@
+{
+  "name": "jobpilot-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --workspace @jobpilot/client\" \"npm run dev --workspace @jobpilot/server\"",
+    "build": "npm run build --workspace @jobpilot/client",
+    "start": "npm run start --workspace @jobpilot/server",
+    "check": "npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  }
+}

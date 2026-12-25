@@ -1,0 +1,30 @@
+{
+  "name": "@jobpilot/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@mistralai/mistralai": "^4.1.0",
+    "bcryptjs": "latest",
+    "bullmq": "latest",
+    "compression": "latest",
+    "cors": "latest",
+    "dotenv": "^18.0.10",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "google-auth-library": "^10.3.0",
+    "helmet": "latest",
+    "ioredis": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "morgan": "latest",
+    "multer": "latest",
+    "playwright": "latest",
+    "socket.io": "latest",
+    "zod": "latest"
+  }
+}
